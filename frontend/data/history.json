@@ -1,20 +1,5 @@
 [
   {
-    "ts": "2026-11-24T16:42:15.199921+00:00",
-    "score": 33,
-    "plant_zscores": {
-      "Doel": 2.13,
-      "Tihange": 1.94,
-      "Gravelines": 1.18,
-      "Chooz": 0.36,
-      "Cattenom": -0.49,
-      "Nogent-sur-Seine": 0.72,
-      "Tricastin": -0.03,
-      "Bugey": -0.34,
-      "Blayais": 1.9
-    }
-  },
-  {
     "ts": "2026-11-25T01:44:34.729375+00:00",
     "score": 34,
     "plant_zscores": {
@@ -161,6 +146,21 @@
       "Tihange": 0.11,
       "Gravelines": 1.18,
       "Chooz": 1.61,
+      "Cattenom": -0.49,
+      "Nogent-sur-Seine": 0.95,
+      "Tricastin": 1.34,
+      "Bugey": 0.36,
+      "Blayais": -0.03
+    }
+  },
+  {
+    "ts": "2026-11-29T23:29:37.519578+00:00",
+    "score": 18,
+    "plant_zscores": {
+      "Doel": -0.28,
+      "Tihange": -0.44,
+      "Gravelines": 1.18,
+      "Chooz": -0.03,
       "Cattenom": -0.49,
       "Nogent-sur-Seine": 0.95,
       "Tricastin": 1.34,
